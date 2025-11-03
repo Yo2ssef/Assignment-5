@@ -1,0 +1,1149 @@
+/* ================== General Styles ================== */
+html {
+    scroll-behavior: smooth;
+    font-size: 1rem;
+}
+
+body {
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.container {
+    width: 95%;
+    margin: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+div img {
+    width: 100%;
+}
+
+.center {
+    text-align: center;
+    padding-top: 4.375rem;
+    padding-bottom: 2.5rem;
+}
+
+a {
+    text-decoration: none;
+    color: transparent;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+    cursor: pointer;
+}
+.w-fc {
+    width: fit-content;
+}
+.no-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.125rem;
+    color: gray;
+}
+.no-button:hover {
+    color: black;
+}
+.border-all {
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+}
+/* =================================================== */
+
+/* ================== Layout and Main Content ================== */
+.all-content {
+    height: fit-content;
+    margin-right: 18%;
+    background-color: #F9FAFB;
+    padding-block: 3rem;
+}
+.activity {
+    padding-block: 1.5rem;
+}
+.activity .container {
+    display: flex;
+    justify-content: space-between;
+}
+.dashboard-summary {
+    width: 35%;
+}
+.recent-transactions {
+    width: 64%;
+    background-color: white;
+}
+.recent-transactions .container {
+    display: flex;
+    flex-wrap: wrap;
+}
+.main-data-row .container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.main {
+    width: 32%;
+    background-color: white;
+    margin-right: 1.25rem;
+}
+.row {
+    width: 32%;
+    margin-left: 1.4375rem;
+}
+.payment-methods {
+    width: 28%;
+    padding: 1.25rem;
+    box-sizing: border-box;
+    margin-left: 0.625rem;
+    height: 112vh;
+}
+/* =================================================== */
+
+/* ================== Sidebar ================== */
+.sidebar {
+    background-color: white;
+    z-index: 9999;
+    height: 100vh;
+    width: fit-content;
+    overflow-y: auto;
+    top: 0;
+    right: 0;
+    position: fixed;
+    padding-inline: 1.5rem;
+    padding-block: 1.5rem;
+}
+.header-sidebar {
+    display: flex;
+    align-items: center;
+}
+.header-sidebar i {
+    padding: 1.25rem;
+    background-color: #3F38DF;
+    box-shadow: 0.3125rem 0.3125rem 0.9375rem #c6dcfc;
+    color: #f8f9fa;
+    font-size: 1.25rem;
+    display: block;
+    border-radius: 1rem;
+    margin-left: 1rem;
+}
+.manage-your-finances h1 {
+    margin: 0;
+}
+.manage-your-finances p {
+    font-weight: 500;
+    margin-top: 0.25rem;
+    color: #6c757d;
+}
+/* Navigation */
+.navigation {
+    margin-top: 1rem;
+}
+.home {
+    color: #0d6efd;
+    font-weight: 700;
+    border-radius: 1rem;
+    padding: 1rem;
+    padding-left: 3rem;
+    margin-top: 1rem;
+}
+.li-1 {
+    background-color: #EFF6FF;
+    border: 0.0625rem solid #DBEAFE;
+}
+.li-6 {
+    color: #6c757d;
+    padding: 1rem;
+    padding-left: 3rem;
+    margin-top: 0.5rem;
+    font-weight: 700;
+}
+.li-6:hover {
+    background-color: #F9FAFB;
+    border-radius: 0.9375rem;
+}
+.fa-house, .navigation i {
+    margin-left: 1rem;
+}
+/* Quick Procedures */
+.quick-procedures{
+   margin-bottom: 3.125rem;
+}
+.quick-procedures h3 {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+}
+.hover-2 {
+    padding: 1.25rem 1.875rem 1.25rem 1.25rem;
+    transition: transform 0.4s;
+    margin-bottom: 1rem;
+    padding-right: 0.5rem;
+}
+.hover-2:hover {
+    background-color: #F9FAFB;
+    border-radius: 0.9375rem;
+    transform: scale(1.05);
+}
+/* Quick Procedures Icons */
+.li-2, .li-3, .li-4, .li-5 {
+    padding: 0.6875rem;
+    border-radius: 0.5rem;
+    display: inline;
+    margin-left: 1rem;
+}
+.li-2 {
+    background-color: #e6effc;
+    color: #0d6efd;
+}
+.li-3 {
+    background-color: #D4F3E1;
+    color: #198754;
+}
+.li-4 {
+    color: #9810FA;
+    background-color: #EFE0FC;
+}
+.li-5 {
+    color:#F54A00 ;
+    background-color: #FBE4D4;
+}
+/* =================================================== */
+
+/* ================== Header ================== */
+.user-info img {
+    width: 27%;
+    border-radius: 0.9375rem;
+    border: 0.125rem solid #E5E7EB;
+}
+.header .container {
+    background-image: linear-gradient(to right, #F5F8FD, white, #F5F8FD);
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 1.25rem;
+    box-sizing: border-box;
+    padding-block: 1.25rem;
+}
+.user-info-search {
+    width: 25%;
+    display: flex;
+    align-items: center;
+}
+.user-info {
+    background-color: white;
+    border-radius: 0.625rem;
+    border: 0.125rem solid #E5E7EB;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+}
+.name-sp-account .name {
+    display: block;
+    font-weight: bolder;
+}
+.name-sp-account .sp-account {
+    display: block;
+    color: #6c757d;
+}
+.bell, .magnifying {
+    border: 0.0625rem solid #E5E7EB;
+    padding: 0.625rem;
+    border-radius: 0.625rem;
+}
+.buttons {
+    display: flex;
+}
+
+.buttons i {
+    padding: 0.8125rem;
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+    background-color: transparent;
+    margin-left: 0.625rem;
+    position: relative; 
+}
+
+.notification-container {
+    position: relative;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -0.6rem;   
+    right: -0.6rem; 
+    background-color: #F00;
+    color: white;
+    font-size: .8125rem;
+    font-weight: 600; 
+    border-radius: 50%; 
+    padding: .3125rem .375rem; 
+    text-align: center;
+    z-index: 10; 
+    border: none;
+}
+.buttons i:hover {
+    background-color: #F3F4F6;
+}
+.online {
+    background-color: #F0FDF4;
+    border: 0.0625rem solid #DBFCE7;
+    border-radius: 0.625rem;
+    display: flex;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    margin-right: 1rem;
+}
+.online span {
+    color: #008236;
+}
+.status-dot {
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 50%;
+    background-color: #03CA53;
+    border: none;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+}
+/* =================================================== */
+
+/* ================== Summary Cards ================== */
+.all-cards {
+    margin-top: 3rem;
+}
+.all-cards .container {
+    display: flex;
+    justify-content: space-between;
+}
+.cards {
+    padding-bottom: 1.5rem;
+    padding-top: 1.5rem;
+    padding-right: 1.5rem;
+    background-color: #fff;
+}
+.finsum {
+    width: fit-content;
+    margin: 0;
+    padding: 0;
+    color: #6c757d;
+}
+.money {
+    width: fit-content;
+    margin: 0;
+    padding: 0;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+.more {
+    width: fit-content;
+    display: block;
+    color: #198754;
+}
+.decrease {
+    width: fit-content;
+    display: block;
+    color: #dc3545;
+}
+.cards-border {
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+    padding-left: 5.9375rem;
+}
+/* =================================================== */
+
+/* ================== Recent Activities ================== */
+.modern-activities {
+    background-color: white;
+}
+.modern-activities h3 {
+    font-size: 1.25rem;
+    width: fit-content;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-right: 1.5rem;
+}
+.new-account, .add-card {
+    display: flex;
+    padding: 0.5rem;
+    margin: 1rem;
+    background-color: #EFF6FF;
+    border-radius: 0.5rem;
+}
+.new-account {
+    border-left: 0.25rem solid #3182FF;
+}
+.new-account i {
+    background-color: #DBEAFE;
+    padding: 0.625rem;
+    color: #0d6efd;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.add-card {
+    border-left: 0.25rem solid #008236;
+}
+.add-card i {
+    background-color: #DBFCE7;
+    padding: 0.625rem;
+    color: #198754;
+    border-radius: 50%;
+    margin-left: 20px;
+
+}
+.header-new-account {
+    display: flex;
+    justify-content: space-between;
+}
+.header-new-account h4 {
+    font-size: 1rem;
+    margin: 0;
+}
+.header-new-account span {
+    font-weight: lighter;
+    color: #0d6efd;
+}
+.new-account p, .add-card p {
+    width: fit-content;
+    font-weight: lighter;
+}
+.ago {
+    color: #6c757d;
+}
+.button-1 {
+    border-top: 0.0625rem solid #F3F4F6;
+    text-align: center;
+    margin: 1rem;
+}
+.button-1 button {
+    margin-top: 0.3125rem;
+    font-size: 1.125rem;
+    border: 0;
+    background-color: #fff;
+    color: #0d6efd;
+    cursor: pointer;
+}
+/* =================================================== */
+
+/* ================== Monthly Bills ================== */
+.monthly-bills {
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+    background-color: white;
+    padding-block: 0.625rem;
+    padding: 0.625rem;
+    margin-top: 0.9375rem;
+}
+.monthly-button {
+    display: flex;
+    justify-content: space-between;
+}
+.monthly-button h3 {
+    font-size: 1.25rem;
+}
+.all-monthly {
+    text-align: center;
+}
+.total {
+    font-size: 1.875rem;
+    font-weight: bold;
+    margin: 0;
+}
+.total-monthly-bills {
+    color: grey;
+    font-size: 0.9375rem;
+}
+.bills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 0.9375rem;
+}
+.bill {
+    border: 0.125rem solid #E5E7EB;
+    border-radius: 0.9375rem;
+    background-color: #F9FAFB;
+    width: 45%;
+    text-align: center;
+}
+.bills i, .bill div i {
+    padding: 0.625rem;
+    border-radius: 0.625rem;
+}
+.bills i {
+    margin-block: 0.9375rem 0.3125rem;
+}
+.fa-wifi {
+    background-color: #DBEAFE;
+    color: #155DFC;
+}
+.fa-bolt {
+    background-color: #FEF9C2;
+    color: #D08700;
+}
+.fa-phone {
+    background-color: #DBFCE7;
+    color: #00A63E;
+}
+.bill div i {
+    color: #ED3941;
+    background-color: #FFE2E2;
+}
+.name-bills {
+    font-size: 0.75rem;
+    margin: 0;
+}
+.price-bills {
+    font-weight: bold;
+    margin: 0;
+}
+.red-bills, .green-bills, .gray-bills {
+    font-size: 0.75rem;
+}
+.red-bills {
+    color: red;
+}
+.green-bills {
+    color: #00A63E;
+}
+.gray-bills {
+    color: gray;
+}
+/* =================================================== */
+
+/* ================== Recent Transactions ================== */
+.header-recent-transactions {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.header-recent-transactions button {
+    font-size: 1.125rem;
+    color: gray;
+}
+.row-1, .row-6 {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    border-bottom: 0.0625rem solid #F3F4F6;
+}
+.pic-name-treatment img {
+    width: 2.1875rem;
+    height: 2.1875rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.pic-name-treatment {
+    display: flex;
+    justify-content: flex-start;
+    width: 25%;
+    gap: 0.625rem;
+}
+.pic-name-treatment p {
+    margin: 0;
+}
+.transaction {
+    color: gray;
+    font-size: 0.8125rem;
+}
+.row-2, .row-3, .row-4, .row-5, .row-7, .row-8, .row-9, .row-10 {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    border-bottom: 0.0625rem solid #F3F4F6;
+    padding-block: 0.625rem;
+    margin-block: 0.625rem;
+}
+.row-10 {
+    border-bottom: none;
+}
+/* Transaction Status/Category Badges */
+.green, .brown, .blue, .users, .red, .yellow {
+    font-size: 0.75rem;
+    padding: 0.1875rem 0.625rem;
+    border-radius: 0.9375rem;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+}
+.green {
+    background-color: #DBFCE7;
+    color: #388C5E;
+}
+.green-text {
+    color: #008236;
+}
+.brown {
+    color: #9F2D00;
+    background-color: #FFEDD4;
+}
+.blue {
+    color: #193CB8;
+    background-color: #DBEAFE;
+}
+.users {
+    color: #6E11B0;
+    background-color: #F3E8FF;
+}
+.red {
+    background-color: #FFE2E2;
+    color: #9F0712;
+}
+.yellow {
+    background-color: #FEF9C2;
+    color: #984B44;
+}
+/* Transaction Icons */
+.row-3 .pic-name-treatment i {
+    color: #F54A00;
+    background-color: #FFEDD4;
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+}
+.row-4 .pic-name-treatment i, .row-8 .pic-name-treatment i {
+    color: #193CB8;
+    background-color: #DBEAFE;
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+}
+.row-7 .pic-name-treatment i {
+    color: #E7000B;
+    background-color: #FFE2E2;
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+}
+.row-9 .pic-name-treatment i {
+    color: #0092B8;
+    background-color: #CEFAFE;
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+}
+.row-10 .pic-name-treatment i {
+    color: #009966;
+    background-color: #D0FAE5;
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+}
+/* =================================================== */
+
+/* ================== Budget Overview ================== */
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 0.9375rem;
+    padding-bottom: 0.9375rem;
+}
+.header-main h3 {
+    font-size: 1.125rem;
+}
+.total-budget, .entertainment, .billing-budget, .personal-care, .home-supplies {
+    padding: 0.625rem;
+    width: 80%;
+    margin: auto;
+    margin-block: 0.3125rem 1.25rem;
+}
+.total-budget {
+    background-color: #EEF4FF;
+}
+.entertainment, .billing-budget, .personal-care, .home-supplies {
+    background-color: #FCFCFD;
+    transition: transform 0.4s;
+}
+.entertainment p, .billing-budget p, .personal-care p, .home-supplies p {
+    margin: 0;
+}
+.entertainment:hover, .billing-budget:hover, .personal-care:hover, .home-supplies:hover {
+    background-color: #F9FAFB;
+    border-radius: 0.9375rem;
+    transform: scale(1.05);
+    box-shadow: 0.375rem 0.375rem 0.625rem #EDEDED;
+}
+.p-1 {
+    color: #155DFC;
+    font-size: 0.8125rem;
+    margin: 0;
+}
+.p-2 {
+    color: #1C39AB;
+    font-size: 1.875rem;
+    font-weight: bold;
+    margin: 0;
+}
+.p-3 {
+    color: gray;
+    font-size: 0.8125rem;
+    margin: 0;
+}
+.p-4 {
+    color: #009966;
+    font-size: 1.125rem;
+    font-weight: bold;
+    margin: 0;
+}
+.left-budget {
+    display: flex;
+    justify-content: left;
+}
+.from-the-budget {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.from-the-budget p {
+    font-size: 0.875rem;
+    color: gray;
+    margin: 0.625rem 0 0.3125rem 0;
+}
+.progress-bar-container, .progress-bar-container-1, .progress-bar-container-2, .progress-bar-container-3, .progress-bar-container-4 {
+    width: 100%;
+    height: 0.5rem;
+    background-color: #e0e0e0;
+    border-radius: 0.46875rem;
+    overflow: hidden;
+    position: relative;
+    margin-block: 0.625rem;
+}
+.progress-bar-fill {
+    width: 82.5%;
+    height: 100%;
+    background: #5967FF;
+    border-top-left-radius: 0.46875rem;
+    border-bottom-left-radius: 0.46875rem;
+    transition: width 0.5s ease-in-out;
+}
+.progress-bar-fill-1 {
+    width: 50%;
+    height: 100%;
+    background: #FF6900;
+    border-top-left-radius: 0.46875rem;
+    border-bottom-left-radius: 0.46875rem;
+    transition: width 0.5s ease-in-out;
+}
+.progress-bar-fill-2 {
+    width: 100%;
+    height: 100%;
+    background: #FB2C36;
+    border-top-left-radius: 0.46875rem;
+    border-bottom-left-radius: 0.46875rem;
+    transition: width 0.5s ease-in-out;
+}
+.progress-bar-fill-3 {
+    width: 80%;
+    height: 100%;
+    background: #F6339A;
+    border-top-left-radius: 0.46875rem;
+    border-bottom-left-radius: 0.46875rem;
+    transition: width 0.5s ease-in-out;
+}
+.progress-bar-fill-4 {
+    width: 86%;
+    height: 100%;
+    background: #00C951;
+    border-top-left-radius: 0.46875rem;
+    border-bottom-left-radius: 0.46875rem;
+    transition: width 0.5s ease-in-out;
+}
+.film, .invoice-dollar, .fa-heart, .fa-cart-shop {
+    display: flex;
+    width: 67%;
+}
+.film i, .invoice-dollar i, .fa-heart i, .fa-cart-shop i {
+    padding: 0.625rem;
+    border-radius: 50%;
+    height: fit-content;
+    margin-left: 0.625rem;
+    width: fit-content;
+}
+.film i {
+    color: #F54A00;
+    background-color: #FFEDD4;
+}
+.invoice-dollar i {
+    color: #E7000B;
+    background-color: #FEE2E2;
+}
+.fa-heart i {
+    color: #E60076;
+    background-color: #FCE7F3;
+}
+.fa-cart-shop i {
+    color: #00A63E;
+    background-color: #DCFCE7;
+}
+.p-5 {
+    font-size: 1.125rem;
+    font-weight: bold;
+}
+.p-6 {
+    font-size: 0.625rem;
+    color: gray;
+}
+.p-7 {
+    font-weight: bold;
+}
+.p-8, .p-9, .p-10, .p-11 {
+    font-size: 0.8125rem;
+    border-radius: 0.625rem;
+    padding: 0.0625rem 0.3125rem;
+}
+.p-8 {
+    background-color: #DCFCE7;
+    color: #00A63E;
+}
+.p-9 {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+.p-10 {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+.p-11 {
+    background-color: #DCFCE7;
+    color: #009966;
+}
+/* =================================================== */
+
+/* ================== Income vs Expense Chart ================== */
+.income {
+    width: 100%;
+    background-color: white;
+    padding: 0.625rem;
+}
+.header-income {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 0.9375rem;
+    padding-bottom: 0.9375rem;
+}
+.header-income h3 {
+    font-size: 1.125rem;
+}
+.expense-income {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 50%;
+    background-color: #fff;
+}
+.green-Income, .red-Income {
+    display: flex;
+    width: 50%;
+}
+.green-square, .red-square {
+    display: block;
+    width: 0.8125rem;
+    height: 0.8125rem;
+    border-radius: 0.1875rem;
+    margin-top: 0.3125rem;
+    margin-left: 0.3125rem;
+}
+.green-square {
+    color: #10B981;
+    background-color: #10B981;
+}
+.red-square {
+    color: #EF4444;
+    background-color: #EF4444;
+}
+.chart-container {
+    display: flex;
+    gap: 0.3125rem;
+    align-items: flex-end;
+    height: 9.375rem;
+}
+.bar {
+    width: 0.9375rem;
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+}
+.red-bar {
+    height: 50%;
+    background-color: #EF4444;
+}
+.green-bar {
+    height: 90%;
+    background-color: #10B981;
+}
+.graph {
+    display: flex;
+    justify-content: space-around;
+}
+.weeks {
+    display: flex;
+    justify-content: space-around;
+}
+.weeks p {
+    color: gray;
+    font-size: 0.875rem;
+}
+/* =================================================== */
+
+/* ================== Account Summary ================== */
+.account-summary {
+    width: 100%;
+    background-color: white;
+    margin-block: 1.25rem;
+    padding: 0.625rem;
+}
+.header-account-summary {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 0.9375rem;
+    padding-bottom: 0.9375rem;
+}
+.header-account-summary h3 {
+    font-size: 1.125rem;
+}
+.current-account, .savings-account, .credit-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F9FAFB;
+    border: 0.0625rem solid #F3F4F6;
+    border-radius: 0.8125rem;
+    padding-inline: 0.625rem;
+    padding-block: 1.25rem;
+}
+.savings-account, .credit-card {
+    margin-block: 0.625rem;
+}
+.fa-building-columns-p, .fa-piggy-bank-p, .fa-credit-card-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.current-account i, .savings-account i, .credit-card i {
+    border-radius: 0.3125rem;
+    padding: 0.625rem 0.75rem;
+    width: fit-content;
+    height: fit-content;
+    margin-left: 0.625rem;
+}
+.current-account i {
+    color: #155DFC;
+    background-color: #DBEAFE;
+}
+.savings-account i {
+    color: #00A63E;
+    background-color: #DBFCE7;
+}
+.credit-card i {
+    color: #9810FA;
+    background-color: #F3E8FF;
+}
+.p-12 {
+    font-weight: bold;
+    margin: 0;
+}
+.p-13 {
+    font-size: 0.8125rem;
+    color: gray;
+    margin: 0;
+}
+.p-14 {
+    font-weight: bold;
+    color: red;
+    margin: 0;
+}
+/* =================================================== */
+
+/* ================== Payment Methods Cards ================== */
+.bank-card-visa-back-side, .bank-card-mastercard-back-side, .bank-card-paypal-back-side {
+    position: relative;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+}
+.bank-card-visa-back-side:hover, .bank-card-mastercard-back-side:hover, .bank-card-paypal-back-side:hover {
+    transform: rotateY(180deg);
+}
+.bank-card-mastercard-back-side {
+    margin-top: 85%;
+}
+.bank-card-paypal-back-side {
+    margin-top: 170%;
+}
+/* Card Front Side */
+.bank-card-visa {
+    width: 85%;
+    border-radius: 0.75rem;
+    color: #fff;
+    padding: 1.25rem;
+    position: absolute;
+    box-shadow: 0 0.375rem 0.9375rem rgba(0,0,0,0.1);
+    backface-visibility: hidden;
+    padding-bottom: 2.0625rem;
+}
+.visa {
+    background-color: #372AAC;
+}
+.mastercard {
+    background-color: #C70036;
+}
+.paypal {
+    background-color: #193CB8;
+}
+.badge-area span {
+    position: absolute;
+    top: 0.625rem;
+    left: 0.625rem;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 0.9375rem;
+    padding: 0.25rem 0.625rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    font-size: 0.75rem;
+}
+.badge-area img {
+    position: absolute;
+    top: 1.875rem;
+    left: 0.625rem;
+    border-radius: 0.9375rem;
+    padding: 0.25rem 0.625rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    font-size: 0.75rem;
+    width: 15%;
+}
+.chip-box {
+    position: absolute;
+    top: 1.5625rem;
+    right: 1.5625rem;
+    width: 2.8125rem;
+    height: 1.875rem;
+    background-color: rgba(170, 170, 170, 0.3);
+    border-radius: 0.375rem;
+}
+.chip {
+    width: 1.6875rem;
+    height: 1.125rem;
+    margin: auto;
+    position: relative;
+    top: 0.10625rem;
+    background-color:rgb(197, 196, 196);
+    border-radius: 0.375rem;
+}
+.digits {
+    margin-top: 4.6875rem;
+    font-size: 1.25rem;
+    letter-spacing: 0.125rem;
+}
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.875rem;
+    font-size: 0.875rem;
+}
+.bank-card-visa p {
+    margin: 0;
+    font-weight: bold;
+}
+.green-papyel {
+    color: #00ff6a;
+}
+/* Card Back Side */
+.back-side {
+    background-color: #0D1422;
+    border-radius: 0.75rem;
+    width: 95%;
+    height: 32vh;
+    padding: 1.25rem;
+    color: #fff;
+    position: absolute;
+    box-shadow: 0 0.375rem 0.9375rem rgba(0,0,0,0.1);
+    font-family: "Tajawal", sans-serif;
+    z-index: -1;
+    transform: rotateY(180deg);
+    box-sizing: border-box;
+}
+.black-strip {
+    background: linear-gradient(to left, #252525, black);
+    height: 2.1875rem;
+    border-radius: 0.375rem;
+}
+.sign-text {
+    font-size: 0.75rem;
+    color: #ccc;
+    margin-top: 0.5rem;
+    text-align: right;
+}
+.white-box {
+    background-color:white;
+    color: #1D1D1D;
+    font-weight: bold;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    width: 90%;
+    margin-top: 0.625rem;
+    font-size: 1rem;
+}
+.cvv-area {
+    margin-top: 1.25rem;
+    margin-right: 80%;
+}
+.cvv {
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: bold;
+    color: gray;
+    margin-bottom: 0.3125rem;
+}
+.cvv-box {
+    background-color: #fff;
+    color: #1D1D1D;
+    width: 3.75rem;
+    height: fit-content;
+    text-align: center;
+    font-weight: bold;
+    padding: 0.375rem 0;
+    border-radius: 0.375rem;
+    box-shadow: 0 0.0625rem 0.1875rem rgba(0,0,0,0.2);
+}
+.cvv-box p {
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin: 0.625rem;
+}
+.cvv-box-paybel {
+    background-color: #fff;
+    color: #1D1D1D;
+    width: fit-content;
+    height: fit-content;
+    text-align: center;
+    font-weight: bold;
+    padding: 0.375rem 0;
+    border-radius: 0.375rem;
+    box-shadow: 0 0.0625rem 0.1875rem rgba(0,0,0,0.2);
+}
+.paypel-p {
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin: 0;
+    padding: 0.3125rem;
+}
+/* =================================================== */
